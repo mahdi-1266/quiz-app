@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "Which city is the capital of Afghanistan?",
+    option1: "Herat",
+    option2: "Kabul",
+    option3: "Mazar Sharif",
+    option4: "Logar",
+    ans: 2,
+  },
+  {
+    question: "Which country is located in the heart of Asia?",
+    option1: "Afghanistan",
+    option2: "Iran",
+    option3: "India",
+    option4: "China",
+    ans: 1,
+  },
+  {
+    question: "Which continent is the tiny continent in the world?",
+    option1: "Asia",
+    option2: "Australia",
+    option3: "America",
+    option4: "Europe",
+    ans: 4,
+  },
+  {
+    question: "Which country is the largest country in the globe?",
+    option1: "China",
+    option2: "India",
+    option3: "Russia",
+    option4: "America",
+    ans: 3,
+  },
+  {
+    question: "Which country does have the most population in the globe?",
+    option1: "India",
+    option2: "China",
+    option3: "Iran",
+    option4: "America",
+    ans: 1,
+  },
+];
